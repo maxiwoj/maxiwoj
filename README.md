@@ -1,6 +1,10 @@
 ## Hello 👋, I'm Max Wojczuk! 
 
-<p align='left'>Technical leader and senior backend engineer with 10 years’ experience designing, developing, and scaling high-performance systems for global audiences. Proven in infrastructure design, backend development, and leading projects end-to-end. Skilled across AdTech, gaming, FinTech, and healthcare with strong cloud and DevOps expertise.</p>
+Engineering manager at [Appliscale](https://appliscale.io/), where my team owns player authentication for a leading gaming company. ~10 years building high-scale systems across AdTech, gaming and helthcare.
+
+<!-- <p align='left'>Technical leader and senior backend engineer with 10 years’ experience designing, developing, and scaling high-performance systems for global audiences. Proven in infrastructure design, backend development, and leading projects end-to-end. Skilled across AdTech, gaming, FinTech, and healthcare with strong cloud and DevOps expertise.</p> -->
+
+On [mwojczuk.xyz](https://mwojczuk.xyz) I write about software architecture, running engineering teams, and the parts of both nobody puts in the slide deck.
 
 **Let's get in touch:** 
 
